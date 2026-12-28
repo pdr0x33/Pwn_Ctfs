@@ -4,7 +4,7 @@ Este repositório reúne os write-ups dos desafios de CTF (Capture The Flag) que
 
 ## 📁 Estrutura do repositório
 
-- **`Ctf_feitas_ao_vivo/`** — desafios resolvidos durante competições de CTF em tempo real, enquanto o evento estava no ar.
+- **`Ctfs_feitas_ao_vivo/`** — desafios resolvidos durante competições de CTF em tempo real, enquanto o evento estava no ar.
 - **`Desafios_pwn/`** — desafios de pwn resolvidos fora de competição, encontrados soltos na internet (plataformas de prática, repositórios públicos, etc.).
 
 Cada subpasta contém o write-up do desafio e, quando aplicável, o script de exploração (exploit) usado para resolvê-lo.
