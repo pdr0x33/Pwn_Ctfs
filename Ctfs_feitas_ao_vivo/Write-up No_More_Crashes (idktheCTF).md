@@ -235,8 +235,6 @@ if __name__ == "__main__":
     p.interactive()
 ```
 
-O laço de tentativas existe porque o RIP forjado é um valor de 8 bytes essencialmente aleatório (depende do guard, que é desconhecido até a primeira execução): se algum desses bytes for `0x0a` (newline), o `sendline` cortaria o payload antes da hora. O script simplesmente descarta a tentativa e reconecta até sair um payload limpo.
-
 ## Conclusão
 
 O desafio combina quatro elementos: um vazamento de memória que entrega o estado original de uma estrutura protegida, um `gets()` sem limite posicionado exatamente antes dessa estrutura, uma forma indireta de provocar um crash controlado através de um ponteiro de função corrompido, e uma defesa da glibc (o pointer guard) que precisa ser revertida matematicamente a partir do vazamento. Combinados, eles permitem redirecionar o próprio mecanismo de recuperação de erros do programa para executar uma função que nunca seria alcançada em condições normais.
